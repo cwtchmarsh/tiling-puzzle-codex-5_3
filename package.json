@@ -1,0 +1,13 @@
+{
+  "name": "mosaic-tiling-puzzle",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm run clean && esbuild src/main.ts --bundle --outfile=docs/bundle.js --platform=browser --target=es2018 && cp index.html docs/index.html",
+    "clean": "rm -rf docs/*"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.2"
+  }
+}
